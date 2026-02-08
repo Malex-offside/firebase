@@ -27,7 +27,7 @@ import org.json.JSONObject;
 public class FirebaseQRGenerator extends AndroidNonvisibleComponent {
 
   private static final String LOG_TAG = "FirebaseQRGenerator";
-  private String firebaseUrl = "https://your-region-your-project-id.cloudfunctions.net/generateQR"; // Replace with your actual Firebase function URL
+  private String firebaseUrl = https://uprak-45bbb-default-rtdb.firebaseio.com/
 
   public FirebaseQRGenerator(ComponentContainer container) {
     super(container.$form());
